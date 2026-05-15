@@ -1,0 +1,14 @@
+
+#Bu{
+  color: rgb(31, 30, 30);
+  background: rgb(97, 171, 97);
+  display: flex;
+  flex: 1;
+  justify-content: center;
+  flex-wrap: nowrap;
+  flex-direction: column;
+
+}
+#But{
+  background: green;
+}
